@@ -5,7 +5,9 @@ urlInMirror = "v${version.main}/${architecture}-linux-comb"
 mirrors = ["https://github.com/comb-lang/comb/releases/download"]
 
 [version]
-main = "0.0.1"
+main = "0.0.3"
 
 [checksums]
 "v0.0.1/amd64-linux-comb" = "5e6878f51a34c863d61e48bb20b9d43c7c431f70d69bc4ae3f20a8d64e74536d"
+"v0.0.2/amd64-linux-comb" = "c6d618fca81e0237262469f3c985989b9f67afe7f818f9201f5e5d1990777574"
+"v0.0.3/amd64-linux-comb" = "2105d0aac7602faa44065df0e8888ad1da2795a832e1e145457a6fa917091361"
