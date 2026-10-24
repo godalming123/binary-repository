@@ -11,9 +11,9 @@ executableDependencies = [[
 ]]
 
 [version]
-main = "2026-10"
-patch = ""
-day = "06"
+main = "2026-11"
+patch = "a"
+day = "03"
 
 [checksums]
 "dev-2026-03/odin-linux-amd64-dev-2026-03.tar.gz" = "60ff31bfb5807617eaa63d4a516f9d64f45e3cd1f5bba952298353036dbe8464"
@@ -25,3 +25,4 @@ day = "06"
 "dev-2026-08/odin-linux-amd64-dev-2026-08.tar.gz" = "d858c0a182bb28d7b04b04dbb8aed592a9c96c84e4400ee917c74b45848a4d87"
 "dev-2026-09/odin-linux-amd64-dev-2026-09.tar.gz" = "167c3e1d7056419dad2e04bb3bd98715b7ff286d4c125f3c5a5ee337c6254283"
 "dev-2026-10/odin-linux-amd64-dev-2026-10.tar.gz" = "c3c8b095621fd0c75f7f73e3a0829f1b4d45324225f20ba11ed8dc4da310a8ab"
+"dev-2026-11a/odin-linux-amd64-dev-2026-11a.tar.gz" = "65c9f6e97d6f8a30930e151f270ce5aeaa98fe8b2ba49fe067394e2af04f7618"

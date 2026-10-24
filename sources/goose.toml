@@ -1,0 +1,14 @@
+homepage = "https://github.com/aardappel/goose"
+urlInMirror = "v${version.main}/goose-v${version.main}-linux-${architecture}.tar.gz"
+compression = ".tar.gz"
+rootPath = "goose-v${version.main}-linux-${architecture}"
+mirrors = ["https://github.com/aardappel/goose/releases/download"]
+
+[checksums]
+"v2026.3/goose-v2026.3-linux-x64.tar.gz" = "06ac30284338269d3996d457412bf4f2b47c1f9a5601de65b6317187fe78d5c9"
+
+[version]
+main = "2026.3"
+
+[architectureNames]
+amd64 = "x64"
