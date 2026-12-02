@@ -1,0 +1,11 @@
+homepage = "https://lean-lang.org/"
+compression = ".tar.zst"
+rootPath = "lean-${version.main}-linux"
+urlInMirror = "v${version.main}/lean-${version.main}-linux.tar.zst"
+mirrors = ["https://github.com/leanprover/lean4/releases/download"]
+
+[version]
+main = "4.37.1"
+
+[checksums]
+"v4.37.1/lean-4.37.1-linux.tar.zst" = "dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1"

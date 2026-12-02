@@ -11,7 +11,7 @@ executableDependencies = [
 ]
 
 [version]
-main = "1.14.0"
+main = "1.19.2"
 
 [architectureNames]
 amd64 = "x86_64"
@@ -19,3 +19,4 @@ amd64 = "x86_64"
 [checksums]
 "gleam-lang/gleam/releases/download/v1.12.0/gleam-v1.12.0-x86_64-unknown-linux-musl.tar.gz" = "039a87bd7294d3cfd2425f56e8ffef508b170ecec42e760806833fb1e0319d49"
 "gleam-lang/gleam/releases/download/v1.14.0/gleam-v1.14.0-x86_64-unknown-linux-musl.tar.gz" = "5dc66abbf3eb80f209f1c261ecfc44dc1404dd8ac503e483369d37182a4fcce8"
+"gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-x86_64-unknown-linux-musl.tar.gz" = "2ba2afb66ca9f6dcc01a4a6e9169b6942963bad6483bec9571ddc078cfe6f41f"

@@ -1,7 +1,7 @@
 homepage = "https://odin-lang.org/"
 description = "Data-oriented programming language"
 licenses = ["BSD-3-Clause"]
-urlInMirror = "dev-${version.main}${version.patch}/odin-linux-${architecture}-dev-${version.main}${version.patch}.tar.gz"
+urlInMirror = "dev-${version.main}${version.patch}/odin-linux-${architecture}-dev-${version.main}${version.patch}${version.extra}.tar.gz"
 rootPath = "odin-linux-${architecture}-nightly+${version.main}-${version.day}"
 compression = ".tar.gz"
 mirrors = ["https://github.com/odin-lang/Odin/releases/download"]
@@ -11,9 +11,10 @@ executableDependencies = [[
 ]]
 
 [version]
-main = "2026-11"
+main = "2026-12"
 patch = "a"
-day = "03"
+extra = "-christmas"
+day = "24"
 
 [checksums]
 "dev-2026-03/odin-linux-amd64-dev-2026-03.tar.gz" = "60ff31bfb5807617eaa63d4a516f9d64f45e3cd1f5bba952298353036dbe8464"
@@ -26,3 +27,5 @@ day = "03"
 "dev-2026-09/odin-linux-amd64-dev-2026-09.tar.gz" = "167c3e1d7056419dad2e04bb3bd98715b7ff286d4c125f3c5a5ee337c6254283"
 "dev-2026-10/odin-linux-amd64-dev-2026-10.tar.gz" = "c3c8b095621fd0c75f7f73e3a0829f1b4d45324225f20ba11ed8dc4da310a8ab"
 "dev-2026-11a/odin-linux-amd64-dev-2026-11a.tar.gz" = "65c9f6e97d6f8a30930e151f270ce5aeaa98fe8b2ba49fe067394e2af04f7618"
+"dev-2026-12/odin-linux-amd64-dev-2026-12.tar.gz" = "ba6a84b22abf05827792352b859a573ddca5c25c7fd1743ca9194609b11fec01"
+"dev-2026-12a/odin-linux-amd64-dev-2026-12a-christmas.tar.gz" = "891edd28dd430925b1d22de0d73e731eb9a74d049bf16ee50244e970b94c00c3"

@@ -1,0 +1,14 @@
+homepage = "https://hylo-lang.org/"
+compression = ".tar.zst"
+urlInMirror = "v${version.main}/hylo-v${version.main}-linux-${architecture}.tar.zst"
+mirrors = ["https://github.com/hylo-lang/hylo-new/releases/download"]
+
+[version]
+main = "0.1.0"
+
+[architectureNames]
+amd64 = "x64"
+
+[checksums]
+"v0.0.11/hylo-v0.0.11-linux-x64.tar.zst" = "032cf96ddedd52b1551dbb51246f193b3852028914b4475ab7211eba330bb8d7"
+"v0.1.0/hylo-v0.1.0-linux-x64.tar.zst" = "53566fe18435569f59ad4c365ce3df12fd2858eb927cff0b7ad1aadb05cfb6a5"

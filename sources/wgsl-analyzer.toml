@@ -1,0 +1,15 @@
+homepage = "https://github.com/wgsl-analyzer/wgsl-analyzer"
+urlInMirror = "${version.main}/wgsl-analyzer-${architecture}-unknown-linux-gnu.gz"
+compression = ".gz"
+filesToMakeExecutable = ["."]
+mirrors = ["https://github.com/wgsl-analyzer/wgsl-analyzer/releases/download"]
+
+[version]
+main = "2026-11-02"
+
+[architectureNames]
+amd64 = "x86_64"
+
+[checksums]
+"2026-11-02/wgsl-analyzer-x86_64-unknown-linux-musl.gz" = "fafbf4ff8c83c201e65ec4a03b55205d485994f6203fd5fffa7dfdb69e10f1a6"
+"2026-11-02/wgsl-analyzer-x86_64-unknown-linux-gnu.gz" = "08ef4b2c5342776fbfe2a4b10af4e4c25a9b99872b71dd4eac27aff3d54add70"

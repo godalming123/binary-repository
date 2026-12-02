@@ -1,0 +1,14 @@
+homepage = "https://myriad-dreamin.github.io/tinymist/"
+urlInMirror = "v${version.main}/tinymist-${architecture}-unknown-linux-gnu.tar.gz"
+compression = ".tar.gz"
+rootPath = "tinymist-${architecture}-unknown-linux-gnu"
+mirrors = ["https://github.com/Myriad-Dreamin/tinymist/releases/download"]
+
+[version]
+main = "0.15.14"
+
+[architectureNames]
+amd64 = "x86_64"
+
+[checksums]
+"v0.15.14/tinymist-x86_64-unknown-linux-gnu.tar.gz" = "579f2c647097190906b0bc2a4b6b118331bf461addcb644676fc1d6e0571f7c6"

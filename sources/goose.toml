@@ -6,9 +6,10 @@ mirrors = ["https://github.com/aardappel/goose/releases/download"]
 
 [checksums]
 "v2026.3/goose-v2026.3-linux-x64.tar.gz" = "06ac30284338269d3996d457412bf4f2b47c1f9a5601de65b6317187fe78d5c9"
+"v2026.6/goose-v2026.6-linux-x64.tar.gz" = "76a4b32b72f8af6e2dbe117a7bcb39318a95781c1f0292e27bc946a83702640b"
 
 [version]
-main = "2026.3"
+main = "2026.6"
 
 [architectureNames]
 amd64 = "x64"
